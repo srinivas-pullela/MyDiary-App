@@ -218,20 +218,6 @@ Database
 
 ---
 
-# 📸 Screenshots
-
-> Add screenshots after completing the UI.
-
-* 🏠 Home Page
-* 🔐 Login Page
-* 📝 Registration Page
-* 📊 Dashboard
-* ✍️ Add Diary Entry
-* 📚 View Entries
-* ✏️ Edit Entry
-
----
-
 # ⚙️ Installation
 
 ### 1️⃣ Clone Repository
