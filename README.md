@@ -416,13 +416,13 @@ You are free to use, modify, and distribute this project under the terms of the 
 
 # 👨‍💻 Author
 
-| Information   | Details                                                 |
-| ------------- | ------------------------------------------------------- |
-| **Name**      | Your Name                                               |
-| **Email**     | [your.email@example.com](mailto:your.email@example.com) |
-| **LinkedIn**  | https://linkedin.com/in/your-profile                    |
-| **GitHub**    | https://github.com/your-username                        |
-| **Portfolio** | https://yourportfolio.com                               |
+| Information   | Details                                                           |
+| ------------- | ----------------------------------------------------------------- |
+| **Name**      | Srinivas                                                          |
+| **Email**     | [srinupullela2004@gmail.com](mailto:srinupullela2004@example.com) |
+| **LinkedIn**  | https://www.linkedin.com/in/srinivas--p/                          |
+| **GitHub**    | https://github.com/srinivas-pullela                               |
+| **Portfolio** | https://srinivas-pullela.github.io/portfolio/                     |
 
 ---
 
